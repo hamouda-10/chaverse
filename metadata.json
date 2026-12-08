@@ -1,0 +1,8 @@
+{
+  "name": "شافيرس — Chaverse",
+  "description": "دار شاي ياباني فاخر ومتجر إلكتروني بالعربية بخط الرقعة — مذاق السكينة في كل فنجان، مع أسعار بالجنيه المصري وخيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
